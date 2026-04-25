@@ -1,2 +1,3 @@
 # my-first-Repo
-y first repository on GitHub！
+my first repository on GitHub！
+Hello Github!
